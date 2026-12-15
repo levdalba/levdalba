@@ -1,39 +1,26 @@
-<a href="https://github.com/levdalba" target="_blank" rel="noreferrer"><img src="levdalbagithub.png" alt="Levan Dalbashvili GitHub profile banner" width="100%" height="auto"/></a>
+# Levan Dalbashvili
 
-# 👋 Hi, I'm Levan Dalbashvili
-I'm an **AI & Data Engineer** and **Full-Stack Developer** with a strong passion for **Machine Learning & Artificial Intelligence** and problem-solving. My background blends **Software Engineering**, **Machine Learning**, and **Data Engineering**, with hands-on experience building production-ready applications and AI systems.
+AI engineer in Bangkok. I build LLM agents, retrieval systems, and the tests that show whether they work. Available now for remote contract work.
 
----
+## Recent work
 
-## 🌐 Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/levani-dalbashvili-911404200/) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/levdalba)
+- **Nexacore, Jun to Dec 2026.** The only engineer at an insurance administrator. I built their claims platform with Next.js, TypeScript and Postgres: 2,600+ claims and about 1,500 automated tests. For a phone damage check I compared three Gemini setups over 300 calls and kept the one with no false alarms.
+- **Issa Compass, internship, Jan to Mar 2026.** A multi-agent support system in Go with MCP tools, searching 40,000+ past conversations. Rules run as plain code, and unsure answers go to a person.
+- **Max Solutions, freelance, Dec 2025 to Jun 2026.** LLM agents that check PDF and Word documents for errors and compliance issues.
 
----
+That code is private. I'm happy to walk through how it works on a call.
 
-## 💻 Tech Stack
-**Languages & Frameworks:** ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%230095D5.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
-**Web & Mobile:** ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next.js](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-**Databases:** ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-**AI, Data & Tools:** ![TensorFlow](https://img.shields.io/badge/tensorflow-%23FF6F00.svg?style=for-the-badge&logo=tensorflow&logoColor=white) ![PyTorch](https://img.shields.io/badge/pytorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23ffffff.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+## Public projects
 
----
+- [coding-agent-benchmarks](https://github.com/ai-dev-labs-open/coding-agent-benchmarks): tests coding agents on eight small repository tasks, with fixed scoring and no model as judge. Python.
+- [ai-pr-reviewer](https://github.com/ai-dev-labs-open/ai-pr-reviewer): a GitHub Action that reviews pull requests with Claude or OpenAI and never runs the pull request's code. TypeScript.
+- [vectora](https://github.com/levdalba/vectora): picks a model for a coding task by quality, cost or a balance of both. Go and SQLite.
+- [repo-explainer](https://github.com/ai-dev-labs-open/repo-explainer) and [ai-commit](https://github.com/ai-dev-labs-open/ai-commit): small command line tools for understanding a repository and writing commit messages. TypeScript.
+- [Chess Chain](https://github.com/kurta17/KKL199): a decentralised chess rating system, built in a team of three.
+- [Escape Kevin](https://escapekevin.tech): a small web game. Get out of an awkward conversation before your train leaves.
 
-## 🚀 Featured Projects
-- **Chess Chain** – Ethereum wallet integration, transactions, cryptographic signatures, Merkle Trees, Ed25519.
-- **Magnus Chess AI** – Deep learning chess AI with PyTorch, MLflow, DVC, and chess engines.
-- **Facial Recognition App** – Built with Python, OpenCV, TensorFlow, and Siamese networks.
-- **Galactic Conquest Game** – Multiplayer 2D interactive game using Next.js, Pixi.js, WebSocket, Redis, PostgreSQL, and Docker.
-- **Ecommerce Website** – React, TypeScript, API, Material UI, Context API, JWT, and Vite.
-- **Fantasy.Space Game Backend** – Kotlin, Spring Boot, JPA, H2 Database.
+I work with Claude Code and Codex every day, and I own the design, the tests and the review.
 
----
+## Contact
 
-## 📊 GitHub Overview
-
-![GitHub profile summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=levdalba&theme=dark)
-
-![Most used languages by commit](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=levdalba&theme=dark)
-
----
-
-[![Profile view count](https://visitcount.itsvg.in/api?id=levdalba&icon=6&color=9)](https://visitcount.itsvg.in)
+[LinkedIn](https://www.linkedin.com/in/levani-dalbashvili-911404200/)
